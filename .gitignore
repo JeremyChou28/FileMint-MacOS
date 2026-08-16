@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode build products and user data
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+
+# Archives and distributable build artifacts
+*.app
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.pkg
+*.dmg
+
+# Local signing material
+*.cer
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+Local.xcconfig
+*.xcconfig.local
+Secrets.xcconfig
+
+# Editors and temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log

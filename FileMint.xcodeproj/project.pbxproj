@@ -1,0 +1,623 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA0000000000000000000001 /* FileTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* FileTemplate.swift */; };
+		BA0000000000000000000002 /* FileMintSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* FileMintSettings.swift */; };
+		BA0000000000000000000003 /* FileMintDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* FileMintDataStore.swift */; };
+		BA0000000000000000000004 /* FilenamePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* FilenamePolicy.swift */; };
+		BA0000000000000000000005 /* ZipArchiveBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* ZipArchiveBuilder.swift */; };
+		BA0000000000000000000006 /* OfficeDocumentFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000006 /* OfficeDocumentFactory.swift */; };
+		BA0000000000000000000007 /* FileCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000007 /* FileCreator.swift */; };
+		BA0000000000000000000008 /* SecurityScopedFolderAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000008 /* SecurityScopedFolderAccess.swift */; };
+		BA0000000000000000000009 /* FileMintApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000001 /* FileMintApp.swift */; };
+		BA000000000000000000000A /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002 /* AppState.swift */; };
+		BA000000000000000000000B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000003 /* RootView.swift */; };
+		BA000000000000000000000C /* TemplatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000004 /* TemplatesView.swift */; };
+		BA000000000000000000000D /* FolderAccessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000005 /* FolderAccessView.swift */; };
+		BA000000000000000000000E /* TryCreateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000006 /* TryCreateView.swift */; };
+		BA000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000001 /* Assets.xcassets */; };
+		BA0000000000000000000010 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000002 /* PrivacyInfo.xcprivacy */; };
+		BA0000000000000000000011 /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* FinderSync.framework */; };
+		BA0000000000000000000012 /* FileMintFinderExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = P00000000000000000000002 /* FileMintFinderExtension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		BA0000000000000000000013 /* FileCreationPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000007 /* FileCreationPrompt.swift */; };
+		BE0000000000000000000001 /* FileTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* FileTemplate.swift */; };
+		BE0000000000000000000002 /* FileMintSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* FileMintSettings.swift */; };
+		BE0000000000000000000003 /* FileMintDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* FileMintDataStore.swift */; };
+		BE0000000000000000000004 /* FilenamePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* FilenamePolicy.swift */; };
+		BE0000000000000000000005 /* ZipArchiveBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* ZipArchiveBuilder.swift */; };
+		BE0000000000000000000006 /* OfficeDocumentFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000006 /* OfficeDocumentFactory.swift */; };
+		BE0000000000000000000007 /* FileCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000007 /* FileCreator.swift */; };
+		BE0000000000000000000008 /* SecurityScopedFolderAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000008 /* SecurityScopedFolderAccess.swift */; };
+		BE0000000000000000000009 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000001 /* FinderSync.swift */; };
+		BE000000000000000000000A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = R00000000000000000000005 /* PrivacyInfo.xcprivacy */; };
+		BE000000000000000000000B /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* FinderSync.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D00000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 200000000000000000000002;
+			remoteInfo = FileMintFinderExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		400000000000000000000004 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BA0000000000000000000012 /* FileMintFinderExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000001 /* FileMintApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileMintApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A00000000000000000000003 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A00000000000000000000004 /* TemplatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplatesView.swift; sourceTree = "<group>"; };
+		A00000000000000000000005 /* FolderAccessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderAccessView.swift; sourceTree = "<group>"; };
+		A00000000000000000000006 /* TryCreateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryCreateView.swift; sourceTree = "<group>"; };
+		A00000000000000000000007 /* FileCreationPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCreationPrompt.swift; sourceTree = "<group>"; };
+		C00000000000000000000001 /* FileTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTemplate.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* FileMintSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileMintSettings.swift; sourceTree = "<group>"; };
+		C00000000000000000000003 /* FileMintDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileMintDataStore.swift; sourceTree = "<group>"; };
+		C00000000000000000000004 /* FilenamePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilenamePolicy.swift; sourceTree = "<group>"; };
+		C00000000000000000000005 /* ZipArchiveBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZipArchiveBuilder.swift; sourceTree = "<group>"; };
+		C00000000000000000000006 /* OfficeDocumentFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfficeDocumentFactory.swift; sourceTree = "<group>"; };
+		C00000000000000000000007 /* FileCreator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCreator.swift; sourceTree = "<group>"; };
+		C00000000000000000000008 /* SecurityScopedFolderAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityScopedFolderAccess.swift; sourceTree = "<group>"; };
+		E00000000000000000000001 /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		F00000000000000000000001 /* FinderSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinderSync.framework; path = System/Library/Frameworks/FinderSync.framework; sourceTree = SDKROOT; };
+		P00000000000000000000001 /* FileMint.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FileMint.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P00000000000000000000002 /* FileMintFinderExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FileMintFinderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		R00000000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		R00000000000000000000002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		R00000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		R00000000000000000000004 /* FileMint.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FileMint.entitlements; sourceTree = "<group>"; };
+		R00000000000000000000005 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		R00000000000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		R00000000000000000000007 /* FileMintFinderExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FileMintFinderExtension.entitlements; sourceTree = "<group>"; };
+		T00000000000000000000001 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		T00000000000000000000002 /* generate_icons.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = generate_icons.py; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		400000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0000000000000000000011 /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE000000000000000000000B /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				T00000000000000000000001 /* Package.swift */,
+				100000000000000000000004 /* Sources */,
+				100000000000000000000006 /* FileMintApp */,
+				10000000000000000000000A /* FileMintFinderExtension */,
+				10000000000000000000000D /* Tools */,
+				100000000000000000000003 /* Products */,
+				10000000000000000000000F /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P00000000000000000000001 /* FileMint.app */,
+				P00000000000000000000002 /* FileMintFinderExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		100000000000000000000004 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000005 /* FileMintCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		100000000000000000000005 /* FileMintCore */ = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000007 /* FileCreator.swift */,
+				C00000000000000000000003 /* FileMintDataStore.swift */,
+				C00000000000000000000002 /* FileMintSettings.swift */,
+				C00000000000000000000001 /* FileTemplate.swift */,
+				C00000000000000000000004 /* FilenamePolicy.swift */,
+				C00000000000000000000006 /* OfficeDocumentFactory.swift */,
+				C00000000000000000000008 /* SecurityScopedFolderAccess.swift */,
+				C00000000000000000000005 /* ZipArchiveBuilder.swift */,
+			);
+			path = FileMintCore;
+			sourceTree = "<group>";
+		};
+		100000000000000000000006 /* FileMintApp */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* AppState.swift */,
+				A00000000000000000000007 /* FileCreationPrompt.swift */,
+				A00000000000000000000001 /* FileMintApp.swift */,
+				100000000000000000000007 /* Views */,
+				100000000000000000000008 /* Resources */,
+			);
+			path = FileMintApp;
+			sourceTree = "<group>";
+		};
+		100000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000005 /* FolderAccessView.swift */,
+				A00000000000000000000003 /* RootView.swift */,
+				A00000000000000000000004 /* TemplatesView.swift */,
+				A00000000000000000000006 /* TryCreateView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		100000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				R00000000000000000000001 /* Assets.xcassets */,
+				R00000000000000000000004 /* FileMint.entitlements */,
+				R00000000000000000000003 /* Info.plist */,
+				R00000000000000000000002 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		10000000000000000000000A /* FileMintFinderExtension */ = {
+			isa = PBXGroup;
+			children = (
+				R00000000000000000000007 /* FileMintFinderExtension.entitlements */,
+				E00000000000000000000001 /* FinderSync.swift */,
+				R00000000000000000000006 /* Info.plist */,
+				R00000000000000000000005 /* PrivacyInfo.xcprivacy */,
+			);
+			path = FileMintFinderExtension;
+			sourceTree = "<group>";
+		};
+		10000000000000000000000D /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				10000000000000000000000E /* IconGenerator */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		10000000000000000000000E /* IconGenerator */ = {
+			isa = PBXGroup;
+			children = (
+				T00000000000000000000002 /* generate_icons.py */,
+			);
+			path = IconGenerator;
+			sourceTree = "<group>";
+		};
+		10000000000000000000000F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* FinderSync.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		200000000000000000000001 /* FileMint */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000002 /* Build configuration list for PBXNativeTarget "FileMint" */;
+			buildPhases = (
+				400000000000000000000001 /* Sources */,
+				400000000000000000000002 /* Frameworks */,
+				400000000000000000000003 /* Resources */,
+				400000000000000000000004 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D00000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = FileMint;
+			productName = FileMint;
+			productReference = P00000000000000000000001 /* FileMint.app */;
+			productType = "com.apple.product-type.application";
+		};
+		200000000000000000000002 /* FileMintFinderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000005 /* Build configuration list for PBXNativeTarget "FileMintFinderExtension" */;
+			buildPhases = (
+				500000000000000000000001 /* Sources */,
+				500000000000000000000002 /* Frameworks */,
+				500000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FileMintFinderExtension;
+			productName = FileMintFinderExtension;
+			productReference = P00000000000000000000002 /* FileMintFinderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					200000000000000000000001 = {
+						CreatedOnToolsVersion = 16.2;
+						ProvisioningStyle = Automatic;
+					};
+					200000000000000000000002 = {
+						CreatedOnToolsVersion = 16.2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 700000000000000000000001 /* Build configuration list for PBXProject "FileMint" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 100000000000000000000002;
+			productRefGroup = 100000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				200000000000000000000001 /* FileMint */,
+				200000000000000000000002 /* FileMintFinderExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		400000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA000000000000000000000F /* Assets.xcassets in Resources */,
+				BA0000000000000000000010 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE000000000000000000000A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		400000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0000000000000000000009 /* FileMintApp.swift in Sources */,
+				BA000000000000000000000A /* AppState.swift in Sources */,
+				BA0000000000000000000013 /* FileCreationPrompt.swift in Sources */,
+				BA000000000000000000000B /* RootView.swift in Sources */,
+				BA000000000000000000000C /* TemplatesView.swift in Sources */,
+				BA000000000000000000000D /* FolderAccessView.swift in Sources */,
+				BA000000000000000000000E /* TryCreateView.swift in Sources */,
+				BA0000000000000000000001 /* FileTemplate.swift in Sources */,
+				BA0000000000000000000002 /* FileMintSettings.swift in Sources */,
+				BA0000000000000000000003 /* FileMintDataStore.swift in Sources */,
+				BA0000000000000000000004 /* FilenamePolicy.swift in Sources */,
+				BA0000000000000000000005 /* ZipArchiveBuilder.swift in Sources */,
+				BA0000000000000000000006 /* OfficeDocumentFactory.swift in Sources */,
+				BA0000000000000000000007 /* FileCreator.swift in Sources */,
+				BA0000000000000000000008 /* SecurityScopedFolderAccess.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE0000000000000000000009 /* FinderSync.swift in Sources */,
+				BE0000000000000000000001 /* FileTemplate.swift in Sources */,
+				BE0000000000000000000002 /* FileMintSettings.swift in Sources */,
+				BE0000000000000000000003 /* FileMintDataStore.swift in Sources */,
+				BE0000000000000000000004 /* FilenamePolicy.swift in Sources */,
+				BE0000000000000000000005 /* ZipArchiveBuilder.swift in Sources */,
+				BE0000000000000000000006 /* OfficeDocumentFactory.swift in Sources */,
+				BE0000000000000000000007 /* FileCreator.swift in Sources */,
+				BE0000000000000000000008 /* SecurityScopedFolderAccess.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 200000000000000000000002 /* FileMintFinderExtension */;
+			targetProxy = D00000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		600000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		600000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		600000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FileMintApp/Resources/FileMint.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileMintApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jianpingzhou.FileMint;
+				PRODUCT_NAME = FileMint;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		600000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FileMintApp/Resources/FileMint.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileMintApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jianpingzhou.FileMint;
+				PRODUCT_NAME = FileMint;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		600000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FileMintFinderExtension/FileMintFinderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileMintFinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jianpingzhou.FileMint.FinderExtension;
+				PRODUCT_NAME = FileMintFinderExtension;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		600000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FileMintFinderExtension/FileMintFinderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FileMintFinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jianpingzhou.FileMint.FinderExtension;
+				PRODUCT_NAME = FileMintFinderExtension;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000001 /* Build configuration list for PBXProject "FileMint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000001 /* Debug */,
+				600000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000002 /* Build configuration list for PBXNativeTarget "FileMint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000003 /* Debug */,
+				600000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000005 /* Build configuration list for PBXNativeTarget "FileMintFinderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000005 /* Debug */,
+				600000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 100000000000000000000001 /* Project object */;
+}
