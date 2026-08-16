@@ -2,12 +2,13 @@
 
 FileMint 是一款原生 macOS 文件创建工具。安装并启用 Finder 扩展后，可以在桌面或任意 Finder 文件夹中通过右键菜单创建常用文本文件、Office 文档或自定义后缀文件。
 
-## 项目路径
+## 获取源码
 
-本机源码位于：
+克隆 GitHub 仓库并进入项目目录：
 
-```text
-/Users/jianpingzhou/Documents/Playground/FileMint
+```sh
+git clone https://github.com/JeremyChou28/FileMint-MacOS.git
+cd FileMint-MacOS
 ```
 
 当前安装的 App 位于：
@@ -66,7 +67,7 @@ FileMint 是一款原生 macOS 文件创建工具。安装并启用 Finder 扩�
 ## 项目结构
 
 ```text
-FileMint/
+FileMint-MacOS/
 ├── FileMint.xcodeproj/             # Xcode 工程
 ├── FileMintApp/                    # 主 App、设置界面和快速创建窗口
 ├── FileMintFinderExtension/        # Finder Sync 右键扩展
@@ -88,10 +89,10 @@ FileMint/
 
 ## 使用 Xcode 构建
 
-1. 在终端进入项目目录：
+1. 在终端进入克隆后的项目根目录：
 
    ```sh
-   cd /Users/jianpingzhou/Documents/Playground/FileMint
+   cd FileMint-MacOS
    ```
 
 2. 打开工程：
@@ -118,7 +119,6 @@ FileMint/
 使用完整 Xcode 工具链构建：
 
 ```sh
-cd /Users/jianpingzhou/Documents/Playground/FileMint
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
   xcodebuild -project FileMint.xcodeproj \
   -scheme FileMint \
