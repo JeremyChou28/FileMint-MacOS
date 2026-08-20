@@ -1,187 +1,191 @@
-# FileMint
+<p align="center">
+  <img src="FileMintApp/Resources/Assets.xcassets/AppIcon.appiconset/FileMintIcon-128.png" width="112" height="112" alt="FileMint 应用图标">
+</p>
 
-FileMint 是一款原生 macOS 文件创建工具。安装并启用 Finder 扩展后，可以在桌面或任意 Finder 文件夹中通过右键菜单创建常用文本文件、Office 文档或自定义后缀文件。
+<h1 align="center">FileMint</h1>
 
-## 获取源码
+<p align="center">
+  在 macOS Finder 右键菜单中直接创建文本、代码与真正可用的 Office 文件。
+</p>
 
-克隆 GitHub 仓库并进入项目目录：
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="https://github.com/JeremyChou28/FileMint-MacOS/issues/new/choose">反馈问题</a> ·
+  <a href="CONTRIBUTING.md">参与贡献</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JeremyChou28/FileMint-MacOS/actions/workflows/ci.yml"><img src="https://github.com/JeremyChou28/FileMint-MacOS/actions/workflows/ci.yml/badge.svg" alt="CI 状态"></a>
+  <img src="https://img.shields.io/badge/macOS-13%2B-111111?logo=apple" alt="支持 macOS 13 及以上版本">
+  <img src="https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white" alt="Swift 5.9 及以上版本">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="MIT 开源许可证"></a>
+</p>
+
+![FileMint 模板设置界面](docs/images/filemint-settings.png)
+
+<p align="center">
+  <img src="docs/images/filemint-create-dialog.png" width="640" alt="FileMint 新建文件窗口">
+</p>
+
+## 为什么需要 FileMint？
+
+Finder 可以新建文件夹，却没有通用的“新建文件”功能。FileMint 把这个能力放到最自然的位置：当前文件夹的右键菜单中。
+
+- 在桌面或任意 Finder 文件夹中直接新建文件。
+- 内置 `txt`、`md`、`py`、`html`、`js`、`css` 和 `json` 模板。
+- 生成真正有效的 `docx`、`pptx` 和 `xlsx` Office Open XML 文档。
+- 支持 `toml`、`yaml`、`go`、`rs` 等任意合法自定义后缀。
+- 支持通过 `{{name}}` 和 `{{date}}` 占位符定制文本模板。
+- 文件重名时自动追加编号，不覆盖已有文件。
+- 可以从 Finder 直接在当前目录打开终端。
+- 主 App 只负责设置；日常创建文件时仅显示简洁的文件名输入窗口。
+
+## 项目状态
+
+FileMint 的核心功能已经可以使用，目前仍在持续开发。仓库现阶段只分发**源代码**，尚未发布经过开发者签名与 Apple 公证的官方安装包。在 [Releases 页面](https://github.com/JeremyChou28/FileMint-MacOS/releases)提供正式版本之前，需要使用自己的 Apple 开发签名从源码安装。
+
+## 环境要求
+
+| 项目 | 要求 |
+| --- | --- |
+| macOS | 13 Ventura 或更高版本 |
+| Xcode | 16 或兼容的新版本 |
+| Swift | 5.9 或更高版本 |
+| Apple 账户 | 本机签名和测试 Finder 扩展时需要 |
+
+使用 Xcode 选择对应目标后，可以为 Apple 芯片和 Intel Mac 构建。
+
+## 从源码安装
+
+### 1. 克隆并打开工程
 
 ```sh
 git clone https://github.com/JeremyChou28/FileMint-MacOS.git
 cd FileMint-MacOS
+open FileMint.xcodeproj
 ```
 
-当前安装的 App 位于：
+### 2. 配置代码签名
+
+在 Xcode 中分别打开下面两个 Target 的 **Signing & Capabilities**：
+
+- `FileMint`
+- `FileMintFinderExtension`
+
+为两个 Target 选择自己的 Apple Development Team，并保持 **Automatically manage signing** 开启。如果 Xcode 提示标识符不可用，请改成属于你自己的唯一 Bundle ID，例如：
 
 ```text
-/Applications/FileMint.app
+com.yourname.FileMint
+com.yourname.FileMint.FinderExtension
 ```
 
-## 核心功能
+Finder 扩展的 Bundle ID 应继续以主 App 的 Bundle ID 为前缀。
 
-- 在桌面和 Finder 文件夹中提供 `New File with FileMint` 右键菜单。
-- 支持输入文件名后按回车直接创建文件。
-- 右键创建结束后自动关闭输入窗口，不额外打开主 App 设置窗口。
-- 内置 `txt`、`md`、`py`、`html`、`js`、`css`、`json` 模板。
-- 支持创建有效的 `docx`、`pptx` 和 `xlsx` Office Open XML 文档。
-- 支持用户添加任意合法文件后缀，例如 `toml`、`yaml`、`go` 或 `rs`。
-- 支持自定义文本模板，并可使用 `{{name}}` 和 `{{date}}` 占位符。
-- 文件重名时自动创建带编号的新文件，避免覆盖已有内容。
-- 主 App 用于管理模板、文件夹权限和通用设置，日常右键创建时无需保持打开。
+### 3. 构建并运行
 
-## 使用方法
+选择 `FileMint` Scheme 和 **My Mac**，然后点击 **Run**。需要稳定安装到本机时，请构建 Release 配置，在 Xcode 的 Products 目录中找到 `FileMint.app`，再将完整 App 放入 `/Applications`。
 
-1. 在桌面空白区域或 Finder 文件夹中单击鼠标右键。
-2. 选择 `New File with FileMint`。
-3. 选择需要创建的文件类型，或选择自定义后缀。
-4. 在弹出的输入窗口中填写文件名。
-5. 按回车创建文件，窗口随后自动关闭。
+不要单独移动 Finder 扩展；它必须保留在 `FileMint.app` 内部。
 
-如未看到右键菜单，请打开 FileMint 主 App，通过扩展管理入口确认 Finder 扩展已经启用。也可以前往 macOS“系统设置”中的扩展管理页面检查 Finder 扩展状态。
+### 4. 完成首次设置
 
-## 内置文件类型
+1. 首次打开 FileMint。
+2. 授予用户主目录权限，或只添加希望允许 FileMint 写入的文件夹。
+3. 点击 **Manage Extension**，在系统设置中启用 FileMint Finder 扩展。
+4. 如果右键菜单没有立即出现，请重新启动 Finder。
+5. 在 Finder 文件夹空白处右键，选择 **New File with FileMint**。
 
-| 类型 | 后缀 | 说明 |
+## 开发与复现
+
+在仓库根目录运行完整验证：
+
+```sh
+make verify
+```
+
+也可以分别执行：
+
+```sh
+make test       # SwiftPM 单元测试
+make validate   # 文件创建及 Office 压缩包结构验证
+make build      # 无签名编译主 App 与 Finder 扩展
+```
+
+`make build` 用来确认两个 macOS Target 可以正常编译，因此会主动关闭代码签名。需要测试真实 Finder 扩展流程时，请在 Xcode 中配置自己的 Team 后运行。
+
+## 支持的文件类型
+
+| 模板 | 后缀 | 生成内容 |
 | --- | --- | --- |
 | Text File | `.txt` | 空白文本文件 |
-| Markdown | `.md` | 包含文件名标题的 Markdown 文件 |
+| Markdown | `.md` | 带文件名标题的 Markdown 文档 |
 | Python | `.py` | 包含 Python shebang 的脚本 |
-| HTML | `.html` | 基础 HTML5 页面 |
-| JavaScript | `.js` | 基础 JavaScript 文件 |
-| CSS | `.css` | 基础样式文件 |
-| JSON | `.json` | 基础 JSON 文件 |
+| HTML | `.html` | 最小可用的 HTML5 页面 |
+| JavaScript | `.js` | JavaScript 初始文件 |
+| CSS | `.css` | CSS 初始文件 |
+| JSON | `.json` | JSON 对象初始文件 |
 | Word Document | `.docx` | 有效的空白 Word 文档 |
 | PowerPoint | `.pptx` | 有效的空白 PowerPoint 演示文稿 |
-| Excel Workbook | `.xlsx` | 包含一个工作表的 Excel 工作簿 |
+| Excel Workbook | `.xlsx` | 包含一个工作表的有效工作簿 |
 
-## 技术架构
+自定义模板可以使用 FileMint 后缀校验规则允许的任意扩展名。
 
-- Swift 与 SwiftUI 构建的原生 macOS App。
-- Finder Sync Extension 提供 Finder 右键菜单。
-- AppKit 独立输入窗口负责快速创建流程。
-- `FileMintCore` 共享文件名校验、模板、文件创建和 Office Open XML 生成逻辑。
-- App 与 Finder 扩展使用独立的 `UserDefaults`，通过分布式通知同步模板和设置。
-- 不依赖 App Group，避免 macOS 15 及更高版本出现额外的“其他 App 数据”隐私授权提示。
-- App Store 构建使用 App Sandbox、安全作用域书签和隐私清单。
+## 工作原理
 
-## 项目结构
-
-```text
-FileMint-MacOS/
-├── FileMint.xcodeproj/             # Xcode 工程
-├── FileMintApp/                    # 主 App、设置界面和快速创建窗口
-├── FileMintFinderExtension/        # Finder Sync 右键扩展
-├── Sources/FileMintCore/           # 核心业务逻辑与 Office 文档生成器
-├── Tests/FileMintCoreTests/        # SwiftPM 单元测试
-├── Tools/FileMintValidator/        # 核心功能命令行验证器
-├── Tools/IconGenerator/            # App 图标生成工具
-├── AppStoreSubmission.md           # App Store 提交检查清单
-├── README.md                       # 英文说明
-└── README_CN.md                    # 中文说明
+```mermaid
+flowchart LR
+    A["Finder 右键菜单"] --> B["Finder Sync 扩展"]
+    B --> C["filemint:// 请求"]
+    C --> D["文件名输入窗口"]
+    D --> E["FileMintCore"]
+    E --> F["在目标目录创建文件"]
 ```
 
-## 开发环境
+| 组件 | 职责 |
+| --- | --- |
+| `FileMintApp` | SwiftUI 设置界面、文件夹权限与快速创建窗口 |
+| `FileMintFinderExtension` | Finder Sync 右键菜单与目标目录识别 |
+| `Sources/FileMintCore` | 模板、文件名校验、文件创建、书签和 Office 文档生成 |
+| `Tests/FileMintCoreTests` | 核心行为与 Office 文件结构测试 |
+| `Tools/FileMintValidator` | 独立验证生成文件及重名处理逻辑 |
 
-- macOS 13 或更高版本。
-- Xcode 16 或兼容版本。
-- Swift 5.9 或更高版本。
-- 如需发布到 App Store，需要有效的 Apple Developer Team。
+主 App 与 Finder 扩展分别使用独立的 `UserDefaults`，并通过分布式通知同步配置。项目不依赖 App Group，从而避免新版 macOS 上额外的数据访问提示。
 
-## 使用 Xcode 构建
+## 权限与隐私
 
-1. 在终端进入克隆后的项目根目录：
+FileMint 运行在 App Sandbox 中。右键菜单可以广泛显示，但只有经过 macOS 授权的目录才能写入。授予一个父目录后，FileMint 会使用安全作用域书签访问其子目录。
 
-   ```sh
-   cd FileMint-MacOS
-   ```
-
-2. 打开工程：
-
-   ```sh
-   open FileMint.xcodeproj
-   ```
-
-3. 在 Xcode 中为 `FileMint` 和 `FileMintFinderExtension` 两个 Target 选择 Apple Developer Team。
-
-4. 如需使用自己的标识符，请同步修改：
-
-   ```text
-   com.jianpingzhou.FileMint
-   com.jianpingzhou.FileMint.FinderExtension
-   ```
-
-5. 选择 `FileMint` Scheme 和 `My Mac`，然后运行工程。
-
-6. 首次运行后启用 Finder 扩展，并按提示授予需要创建文件的文件夹权限。
-
-## 命令行构建与验证
-
-使用完整 Xcode 工具链构建：
-
-```sh
-DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
-  xcodebuild -project FileMint.xcodeproj \
-  -scheme FileMint \
-  -configuration Debug \
-  build
-```
-
-运行核心验证器：
-
-```sh
-/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift \
-  run --disable-sandbox FileMintValidator
-```
-
-运行 SwiftPM 测试：
-
-```sh
-/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift \
-  test --disable-sandbox
-```
-
-验证器会检查文件重名处理、Office 文件 ZIP 完整性，以及 PowerPoint 主题、母版和幻灯片尺寸等关键 PresentationML 结构。
-
-## macOS 权限模型
-
-Finder 右键菜单可以在所有普通 Finder 位置显示，但文件创建仍受 macOS 沙盒、TCC 和受保护目录规则限制。
-
-对于 App Store 沙盒版本，建议首次打开 FileMint 时授予用户主目录或常用父目录。授予父目录后，其下的桌面、文稿、下载和项目子目录通常无需重复授权。
-
-FileMint 不收集用户数据、不进行跟踪，也不上传创建的文件、文件名或模板内容。主 App 与 Finder 扩展均包含 `PrivacyInfo.xcprivacy`。
-
-## Office 文件兼容性
-
-`docx`、`pptx` 和 `xlsx` 不是简单的空文件，而是由 FileMint 生成的 Office Open XML 压缩包。
-
-PowerPoint 生成器包含有效的演示文稿关系、幻灯片、版式、母版、主题和文本样式。旧版本 FileMint 曾生成带非法 `type="wide"` 属性的 PPTX；该问题已经修复。旧文件不会自动更新，需要在 PowerPoint 中修复后保存，或使用新版 FileMint 重新创建。
-
-## App Store 发布
-
-发布前请阅读 [AppStoreSubmission.md](AppStoreSubmission.md)，完成签名、沙盒权限、Finder 扩展、隐私清单和手动 QA 检查。
-
-正式归档时：
-
-1. 为两个 Target 配置正确的 Developer Team 和 Bundle ID。
-2. 选择 `Any Mac` 或通用 macOS 目标。
-3. 执行 `Product > Archive`。
-4. 在 Organizer 中验证归档。
-5. 上传到 App Store Connect。
+FileMint 不收集统计数据、不跟踪用户、不连接服务器，也不会上传文件名、模板或文件内容。主 App 与 Finder 扩展都包含隐私清单。
 
 ## 常见问题
 
-### Finder 中没有 FileMint 右键菜单
+### Finder 中没有右键菜单
 
-确认 Finder 扩展已经启用，然后重启 Finder 或重新登录 macOS。
+- 打开 FileMint，确认左下角显示 **Finder extension on**。
+- 点击 **Manage Extension**，在系统设置中启用扩展。
+- 执行 `killall Finder` 重启 Finder，或退出并重新登录系统。
+- 确认系统中没有同时注册多个开发版本的 FileMint。
 
-### 右键创建后没有出现输入窗口
+### 选择文件类型后没有出现文件名窗口
 
-确认 `/Applications/FileMint.app` 存在，并检查 Finder 扩展是否仍指向当前安装版本。重新运行主 App 通常可以让 Launch Services 注册 URL 路由。
+- 为了稳定测试，请将完整 App 放在 `/Applications/FileMint.app`。
+- 至少打开一次 FileMint，让 Launch Services 注册 `filemint://` URL。
+- 修改 Bundle ID 后，必须同时重新构建主 App 与 Finder 扩展。
 
-### 无法在某个文件夹创建文件
+### 无法在某个目录创建文件
 
-该目录可能受 macOS 保护，或 App Store 沙盒版本尚未获得对应父目录的访问权限。请在 FileMint 设置中授予该文件夹或更高层级目录。
+- 在 FileMint 的 **Finder Access** 中添加该目录或它的父目录。
+- 即使右键菜单可见，部分受保护的系统位置仍可能不可写。
+- 检查当前 macOS 用户是否对目标目录具有写权限。
 
-### 新建的旧版 PPTX 提示需要修复
+准备 App Store 版本时，请继续阅读 [AppStoreSubmission.md](AppStoreSubmission.md)。
 
-确认已经使用最新安装版 FileMint 创建文件。此前生成的 PPTX 可以在 PowerPoint 中选择“修复”并重新保存。
+## 参与贡献
+
+欢迎提交 Bug、功能建议、文档改进和 Pull Request。开始开发前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，提交问题时请使用仓库的 Issue 表单，以便提供 macOS 版本和安装方式等必要信息。
+
+涉及安全的问题请按照 [SECURITY.md](SECURITY.md) 中的私密渠道报告。
+
+## 开源许可
+
+FileMint 使用 [MIT License](LICENSE) 开源。
